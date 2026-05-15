@@ -1,0 +1,1 @@
+# Upgrade-Windows-10-to-Windows-11-25H2-on-Unsupported-Hardware
